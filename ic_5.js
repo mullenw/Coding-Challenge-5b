@@ -43,3 +43,15 @@ function priceAfterCategoryDiscount(product) {
 };
 
 console.log(priceAfterCategoryDiscount(products[0]));
+
+function findProductById(id) {
+    for (let p of products) {
+        if (p.id === id) {
+            return p;
+        }
+        return null;
+}};
+console.log(findProductById(202));
+
+
+
